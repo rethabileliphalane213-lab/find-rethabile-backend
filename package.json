@@ -1,0 +1,16 @@
+{
+  "name": "find-rethabile-backend",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Rethabile Liphalane",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "node main"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1"
+  }
+}
